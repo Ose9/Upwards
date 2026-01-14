@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upwards Society for Social Upliftment</title>
+   <link rel="icon" type="image/x-icon" href="/ngo.png">
+  <meta name="description" content="Upwards Society for Social Upliftment - NGO working for social change, empowerment, and community development." />
+
+  <!-- Tailwind CSS via CDN (v4 browser build) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Simple fade-in animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <nav class="mx-auto max-w-6xl flex items-center justify-between px-4 py-3 md:py-4">
+      <a href="#home" class="flex items-center gap-2">
+        <div class="flex h-9 w-9 items-center justify-center rounded-full bg-emerald-600 text-white font-bold">
+          US
+        </div>
+        <div class="leading-tight">
+          <p class="font-semibold text-slate-900 text-sm md:text-base">Upwards Society</p>
+          <p class="text-[10px] md:text-xs text-slate-500 uppercase tracking-wide">for Social Upliftment</p>
+        </div>
+      </a>
+
+      <button id="mobile-menu-btn" class="md:hidden inline-flex items-center justify-center rounded-md p-2 text-slate-600 hover:bg-slate-100">
+        <span class="sr-only">Open main menu</span>
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+
+      <div id="nav-links" class="hidden md:flex gap-6 text-sm font-medium text-slate-700">
+        <a href="#home" class="hover:text-emerald-600 nav-link">Home</a>
+        <a href="#about" class="hover:text-emerald-600 nav-link">About Us</a>
+        <a href="#five-day-care" class="hover:text-emerald-600 nav-link">Five Day Care</a>
+        <a href="#projects" class="hover:text-emerald-600 nav-link">Projects</a>
+        <a href="#team" class="hover:text-emerald-600 nav-link">Our Team</a>
+        <a href="#contact" class="hover:text-emerald-600 nav-link">Contact &amp; Career</a>
+      </div>
+    </nav>
+
+    <!-- Mobile nav -->
+    <div id="mobile-menu" class="md:hidden hidden border-t border-slate-200 bg-white">
+      <div class="space-y-1 px-4 py-3 text-sm font-medium text-slate-700">
+        <a href="#home" class="block py-1 nav-link">Home</a>
+        <a href="#about" class="block py-1 nav-link">About Us</a>
+        <a href="#projects" class="block py-1 nav-link">Projects</a>
+        <a href="#team" class="block py-1 nav-link">Our Team</a>
+        <a href="#contact" class="block py-1 nav-link">Contact &amp; Career</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4">
+    <!-- Hero / Home -->
+    <section id="home" class="min-h-[70vh] flex flex-col-reverse md:flex-row items-center gap-10 py-12 md:py-20 fade-in">
+      <div class="md:w-1/2">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-600 mb-3">Upwards Society for Social Upliftment</p>
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-4 leading-tight">
+          Empowering communities,
+          <span class="text-emerald-600">one step at a time.</span>
+        </h1>
+        <p class="text-slate-600 mb-6 text-sm md:text-base max-w-xl">
+          Upwards Society for Social Upliftment is a non-profit organisation dedicated to education, livelihood,
+          health, and empowerment of marginalized communities. We work at the grassroots level to create sustainable,
+          long-term change.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#projects" class="inline-flex items-center justify-center rounded-full bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-emerald-700">
+            Explore Our Projects
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center rounded-full border border-emerald-600 px-5 py-2.5 text-sm font-semibold text-emerald-700 hover:bg-emerald-50">
+            Partner with Us
+          </a>
+        </div>
+      </div>
+
+      <div class="md:w-1/2 flex justify-center">
+        <div class="relative w-full max-w-md">
+          <div class="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-emerald-100 via-sky-100 to-amber-100 blur-xl opacity-70"></div>
+          <div class="relative rounded-3xl bg-white p-6 shadow-xl border border-slate-100">
+            <div class="grid grid-cols-2 gap-4 text-center text-xs">
+              <div class="rounded-2xl bg-emerald-50 p-4">
+                <p class="text-2xl font-bold text-emerald-700">10+ </p>
+                <p class="text-slate-600 mt-1">Communities reached</p>
+              </div>
+              <div class="rounded-2xl bg-sky-50 p-4">
+                <p class="text-2xl font-bold text-sky-700">500+ </p>
+                <p class="text-slate-600 mt-1">Lives impacted</p>
+              </div>
+              <div class="rounded-2xl bg-amber-50 p-4">
+                <p class="text-2xl font-bold text-amber-700">20+ </p>
+                <p class="text-slate-600 mt-1">Active volunteers</p>
+              </div>
+              <div class="rounded-2xl bg-violet-50 p-4">
+                <p class="text-2xl font-bold text-violet-700">5+ </p>
+                <p class="text-slate-600 mt-1">Ongoing projects</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+      
+    <!-- About Us -->
+    <section id="about" class="py-14 md:py-20 border-t border-slate-200 fade-in">
+      <div class="grid gap-10 md:grid-cols-2 items-start">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4">About Upwards Society</h2>
+          <p class="text-slate-600 text-sm md:text-base mb-4">
+            Upwards Society for Social Upliftment is a registered NGO committed to building an equitable society where
+            every individual has access to opportunities, dignity, and a better quality of life.
+          </p>
+          <p class="text-slate-600 text-sm md:text-base mb-4">
+            We focus on holistic development through interventions in education, health, skills development, and
+            community mobilisation. By partnering with local communities, volunteers, and supporters, we co-create
+            solutions that are practical, inclusive, and sustainable.
+          </p>
+          <div class="grid gap-4 md:grid-cols-2 text-sm mt-2">
+            <div class="bg-white border border-slate-100 rounded-2xl p-4 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Our Vision</h3>
+              <p class="text-slate-600">
+                A just and inclusive society where every person can realise their full potential and live with dignity.
+              </p>
+            </div>
+            <div class="bg-white border border-slate-100 rounded-2xl p-4 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Our Mission</h3>
+              <p class="text-slate-600">
+                To uplift vulnerable communities by enabling access to education, livelihoods, health, and social
+                support through grassroots programmes.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="space-y-4 text-sm">
+          <h3 class="font-semibold text-slate-900 text-base">Core Focus Areas</h3>
+          <ul class="space-y-2 text-slate-600 list-disc pl-5">
+            <li><span class="font-semibold text-slate-800">Education:</span> after-school programmes, scholarships,
+              digital literacy, and mentorship for children and youth.</li>
+            <li><span class="font-semibold text-slate-800">Livelihoods:</span> skill-building workshops, vocational
+              training, and entrepreneurship support.</li>
+            <li><span class="font-semibold text-slate-800">Health &amp; Wellbeing:</span> awareness camps, basic health
+              screenings, menstrual health education, and mental health support.</li>
+            <li><span class="font-semibold text-slate-800">Community Development:</span> capacity building, leadership
+              training, and strengthening local support systems.</li>
+          </ul>
+
+          <h3 class="font-semibold text-slate-900 text-base mt-4">Our Approach</h3>
+          <ul class="space-y-2 text-slate-600 list-disc pl-5">
+            <li>Listening to communities and designing programmes with them, not just for them.</li>
+            <li>Building long-term relationships instead of one-time interventions.</li>
+            <li>Collaborating with schools, local institutions, and other NGOs for greater impact.</li>
+            <li>Ensuring transparency, accountability, and measurable outcomes.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+          <!-- Five Day Care -->
+        <section id="five-day-care" class="py-14 md:py-20 border-t border-slate-200 fade-in">
+          <div class="grid gap-10 md:grid-cols-[1.1fr,0.9fr] items-start">
+            <!-- Text content -->
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-600 mb-3">
+                Five Day Care
+              </p>
+              <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4">
+                A sanitary napkin initiative for every woman.
+              </h2>
+              <p class="text-slate-600 text-sm md:text-base mb-4">
+                Five Day Care is an initiative by our NGO to provide biodegradable, plastic-free sanitary napkins to women,
+                ensuring menstrual health with minimal environmental impact.
+              </p>
+              <p class="text-slate-600 text-sm md:text-base mb-4">
+                Through our affordable subscription plans, women can receive a regular supply of eco-friendly pads at their doorstep,
+                along with access to gynaecology consultation for informed and dignified menstrual care.
+              </p>
+              <ul class="space-y-2 text-slate-600 list-disc pl-5 text-sm md:text-base">
+                <li>Biodegradable, plastic-free pads that are gentle on the body and the planet.</li>
+                <li>Reliable access every month, quarter, or year as per your comfort.</li>
+                <li>Health-focused support including complimentary gynaec consultations in select plans.</li>
+              </ul>
+            </div>
+    
+            <!-- Plans -->
+            <div class="space-y-4">
+              <h3 class="font-semibold text-slate-900 text-base mb-2">Subscription Plans</h3>
+    
+              <!-- Monthly -->
+              <article class="bg-white border border-slate-100 rounded-2xl p-5 shadow-sm text-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <h4 class="font-semibold text-slate-900 text-sm md:text-base">Monthly Plan</h4>
+                  <span class="text-emerald-700 font-semibold text-sm">₹99 / month</span>
+                </div>
+                <p class="text-slate-600 text-[13px]">
+                  Regular supply of biodegradable, plastic-free sanitary pads delivered every month.
+                </p>
+              </article>
+    
+              <!-- Quarterly -->
+              <article class="bg-emerald-50 border border-emerald-100 rounded-2xl p-5 shadow-sm text-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <h4 class="font-semibold text-slate-900 text-sm md:text-base">Quarterly Plan</h4>
+                  <span class="text-emerald-700 font-semibold text-sm">₹599 / 4 months</span>
+                </div>
+                <p class="text-slate-600 text-[13px] mb-1">
+                  Supply of biodegradable pads every 4 months.
+                </p>
+                <p class="text-emerald-700 text-[12px] font-medium">
+                  Includes <span class="font-semibold">free gynaecologist consultation</span>.
+                </p>
+              </article>
+    
+              <!-- Yearly -->
+              <article class="bg-white border border-slate-100 rounded-2xl p-5 shadow-sm text-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <h4 class="font-semibold text-slate-900 text-sm md:text-base">Yearly Plan</h4>
+                  <span class="text-emerald-700 font-semibold text-sm">₹1299 / year</span>
+                </div>
+                <p class="text-slate-600 text-[13px] mb-1">
+                  Year-round supply of biodegradable pads with one simple annual subscription.
+                </p>
+                <p class="text-emerald-700 text-[12px] font-medium">
+                  Includes <span class="font-semibold"> free gynaecologist consultation</span>.
+                </p>
+              </article>
+    
+              <!-- Optional CTA -->
+              <div>
+                <a href="#contact" class="inline-flex items-center justify-center rounded-full bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-emerald-700">
+                  Enquire / Subscribe
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+
+
+    <!-- Projects / Gallery -->
+    <section id="projects" class="py-14 md:py-20 border-t border-slate-200 fade-in">
+      <div class="flex items-center justify-between gap-4 mb-8">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold text-slate-900">Projects &amp; Gallery</h2>
+          <p class="mt-2 text-slate-600 text-sm md:text-base max-w-xl">
+            A snapshot of some initiatives led by Upwards Society for Social Upliftment. You can later replace these
+            placeholders with real project photos and descriptions.
+          </p>
+        </div>
+        <span class="hidden md:inline-flex items-center rounded-full bg-emerald-50 px-4 py-1 text-xs font-medium text-emerald-700 border border-emerald-100">
+          Always looking for partners &amp; volunteers
+        </span>
+      </div>
+
+      <!-- Project cards -->
+      <div class="grid gap-6 md:grid-cols-3">
+        <!-- Project 1 -->
+        <article class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+          <div class="relative h-40 bg-gradient-to-br from-emerald-300 via-emerald-500 to-sky-500 flex items-end p-3">
+            <p class="text-[11px] text-white/90">Replace this with a photo from an actual field visit or workshop.</p>
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <h3 class="font-semibold text-slate-900 mb-1 text-sm md:text-base">Community Learning Centres</h3>
+            <p class="text-[13px] text-slate-600 mb-3">
+              Safe and supportive learning spaces for children from low-income communities, with mentoring and digital
+              access.
+            </p>
+            <div class="mt-auto flex items-center justify-between text-[11px] text-slate-500">
+              <span>Education • Ongoing</span>
+              <button class="text-emerald-600 font-semibold hover:text-emerald-700 project-more" data-project="Community Learning Centres">Know more</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+          <div class="relative h-40 bg-gradient-to-br from-amber-300 via-amber-500 to-rose-500 flex items-end p-3">
+            <p class="text-[11px] text-white/90">Add photos from skills training sessions, craft work, or exhibitions.</p>
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <h3 class="font-semibold text-slate-900 mb-1 text-sm md:text-base">Skill Development Workshops</h3>
+            <p class="text-[13px] text-slate-600 mb-3">
+              Vocational and life-skills training for youth and women, enabling them to secure dignified livelihoods.
+            </p>
+            <div class="mt-auto flex items-center justify-between text-[11px] text-slate-500">
+              <span>Livelihoods • Ongoing</span>
+              <button class="text-emerald-600 font-semibold hover:text-emerald-700 project-more" data-project="Skill Development Workshops">Know more</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm flex flex-col">
+          <div class="relative h-40 bg-gradient-to-br from-sky-300 via-sky-500 to-violet-500 flex items-end p-3">
+            <p class="text-[11px] text-white/90">Use real images from health camps, awareness rallies, or community meetings.</p>
+          </div>
+          <div class="p-4 flex-1 flex flex-col">
+            <h3 class="font-semibold text-slate-900 mb-1 text-sm md:text-base">Health &amp; Awareness Camps</h3>
+            <p class="text-[13px] text-slate-600 mb-3">
+              Community-based health check-ups, nutrition awareness, and wellbeing programmes for families.
+            </p>
+            <div class="mt-auto flex items-center justify-between text-[11px] text-slate-500">
+              <span>Health • Seasonal</span>
+              <button class="text-emerald-600 font-semibold hover:text-emerald-700 project-more" data-project="Health &amp; Awareness Camps">Know more</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Simple gallery placeholder -->
+      <div class="mt-10">
+        <h3 class="font-semibold text-slate-900 mb-3 text-base">Photo Gallery</h3>
+        <p class="text-[13px] text-slate-600 mb-4">You can replace these placeholders with actual images from your events and field activities.</p>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+          <div class="aspect-[4/3] rounded-xl bg-slate-200 flex items-center justify-center text-[11px] text-slate-600">Image 1</div>
+          <div class="aspect-[4/3] rounded-xl bg-slate-200 flex items-center justify-center text-[11px] text-slate-600">Image 2</div>
+          <div class="aspect-[4/3] rounded-xl bg-slate-200 flex items-center justify-center text-[11px] text-slate-600">Image 3</div>
+          <div class="aspect-[4/3] rounded-xl bg-slate-200 flex items-center justify-center text-[11px] text-slate-600">Image 4</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Team -->
+    <section id="team" class="py-14 md:py-20 border-t border-slate-200 fade-in">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-slate-900">Our Team</h2>
+        <p class="mt-2 text-slate-600 text-sm md:text-base">
+          Upwards Society for Social Upliftment is powered by a dedicated team of professionals, community leaders,
+          and volunteers who share a common dream of inclusive growth.
+        </p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        <!-- Example team member cards (replace with real names & roles) -->
+        <article class="bg-white border border-slate-100 rounded-2xl p-5 shadow-sm flex flex-col items-center text-center">
+          <div class="h-20 w-20 rounded-full bg-emerald-100 flex items-center justify-center text-2xl font-semibold text-emerald-700 mb-3">
+            A
+          </div>
+          <h3 class="font-semibold text-slate-900 text-sm md:text-base">[Founder / President Name]</h3>
+          <p class="text-[12px] text-emerald-700 font-medium mb-2">Founder &amp; President</p>
+          <p class="text-[12px] text-slate-600">
+            Leads the vision and strategy of the organisation, building partnerships and guiding programmes.
+          </p>
+        </article>
+
+        <article class="bg-white border border-slate-100 rounded-2xl p-5 shadow-sm flex flex-col items-center text-center">
+          <div class="h-20 w-20 rounded-full bg-sky-100 flex items-center justify-center text-2xl font-semibold text-sky-700 mb-3">
+            B
+          </div>
+          <h3 class="font-semibold text-slate-900 text-sm md:text-base">[Programme Lead Name]</h3>
+          <p class="text-[12px] text-emerald-700 font-medium mb-2">Programme Lead</p>
+          <p class="text-[12px] text-slate-600">
+            Coordinates field activities, manages volunteers, and ensures quality implementation.
+          </p>
+        </article>
+
+        <article class="bg-white border border-slate-100 rounded-2xl p-5 shadow-sm flex flex-col items-center text-center">
+          <div class="h-20 w-20 rounded-full bg-amber-100 flex items-center justify-center text-2xl font-semibold text-amber-700 mb-3">
+            C
+          </div>
+          <h3 class="font-semibold text-slate-900 text-sm md:text-base">[Volunteer Coordinator Name]</h3>
+          <p class="text-[12px] text-emerald-700 font-medium mb-2">Volunteer Coordinator</p>
+          <p class="text-[12px] text-slate-600">
+            Engages volunteers, plans events, and builds a strong community support network.
+          </p>
+        </article>
+      </div>
+
+      <p class="mt-6 text-center text-[13px] text-slate-500">You can add more team members or advisory board profiles as your organisation grows.</p>
+    </section>
+
+    <!-- Contact & Career -->
+    <section id="contact" class="py-14 md:py-20 border-t border-slate-200 fade-in">
+      <div class="grid gap-10 md:grid-cols-[1.1fr,0.9fr] items-start">
+        <!-- Contact Form -->
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-2">Contact Us</h2>
+          <p class="text-slate-600 text-sm md:text-base mb-6">
+            Whether you are an individual, institution, or corporate partner, we would love to hear from you. Share your
+            questions, ideas, or collaboration requests below.
+          </p>
+
+          <form id="contact-form" class="bg-white border border-slate-100 rounded-2xl p-5 shadow-sm space-y-4 text-sm">
+            <div class="grid gap-4 md:grid-cols-2">
+              <div>
+                <label for="name" class="block text-xs font-medium text-slate-700 mb-1">Full Name</label>
+                <input id="name" name="name" type="text" required class="block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500" />
+              </div>
+              <div>
+                <label for="email" class="block text-xs font-medium text-slate-700 mb-1">Email</label>
+                <input id="email" name="email" type="email" required class="block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500" />
+              </div>
+            </div>
+
+            <div class="grid gap-4 md:grid-cols-2">
+              <div>
+                <label for="phone" class="block text-xs font-medium text-slate-700 mb-1">Phone (optional)</label>
+                <input id="phone" name="phone" type="tel" class="block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500" />
+              </div>
+              <div>
+                <label for="type" class="block text-xs font-medium text-slate-700 mb-1">I am reaching out as a</label>
+                <select id="type" name="type" class="block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500">
+                  <option>Individual</option>
+                  <option>Volunteer</option>
+                  <option>Corporate / CSR</option>
+                  <option>Institution</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="message" class="block text-xs font-medium text-slate-700 mb-1">Message</label>
+              <textarea id="message" name="message" rows="4" required class="block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500"></textarea>
+            </div>
+
+            <p class="text-[11px] text-slate-500">Note: This demo form does not send emails yet. You can integrate it with a service like Formspree, Google Forms, or a custom backend later.</p>
+
+            <button type="submit" class="inline-flex items-center justify-center rounded-full bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-emerald-700">
+              Submit Enquiry
+            </button>
+            <p id="contact-success" class="hidden text-[12px] text-emerald-700 mt-2">Thank you for reaching out! We have recorded your message.</p>
+          </form>
+        </div>
+
+        <!-- Careers / Volunteering -->
+        <div>
+          <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-2">Careers &amp; Volunteering</h3>
+          <p class="text-slate-600 text-sm md:text-base mb-4">
+            Join the Upwards Society for Social Upliftment team to contribute your time, skills, or professional
+            expertise. We welcome passionate individuals from diverse backgrounds.
+          </p>
+
+          <div class="bg-white border border-slate-100 rounded-2xl p-5 shadow-sm text-sm space-y-4">
+            <div>
+              <h4 class="font-semibold text-slate-900 mb-1 text-sm">Current Opportunities</h4>
+              <ul class="list-disc pl-5 text-slate-600 space-y-1 text-[13px]">
+                <li>Volunteer – Community Teaching Assistant</li>
+                <li>Intern – Social Media &amp; Communications</li>
+                <li>Volunteer – Event &amp; Outreach Support</li>
+              </ul>
+              <p class="text-[11px] text-slate-500 mt-2">You can update this list anytime with real openings.</p>
+            </div>
+
+            <div>
+              <h4 class="font-semibold text-slate-900 mb-1 text-sm">Send Your Profile</h4>
+              <p class="text-slate-600 text-[13px] mb-2">
+                Email your CV and a short note on why you wish to work with us to:
+              </p>
+              <p class="text-[13px] font-mono text-emerald-700 break-all">[your-email]@upwardssociety.org</p>
+              <p class="text-[11px] text-slate-500 mt-1">Replace this placeholder email with your official NGO email address.</p>
+            </div>
+
+            <div>
+              <h4 class="font-semibold text-slate-900 mb-1 text-sm">Office &amp; Contact Details</h4>
+              <p class="text-[13px] text-slate-600">
+                Address line 1<br />
+                Address line 2<br />
+                City, State, PIN<br />
+                Phone: +91-XXXXXXXXXX
+              </p>
+              <p class="text-[11px] text-slate-500 mt-1">Update with your registered office address and official contact number.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-3 text-[12px] text-slate-500">
+      <p>© <span id="year"></span> Upwards Society for Social Upliftment. All rights reserved.</p>
+      <p class="flex flex-wrap items-center gap-2">
+        <span>Registered NGO • Social Upliftment &amp; Community Development</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Project modal -->
+  <div id="project-modal" class="fixed inset-0 bg-black/40 flex items-center justify-center z-50 hidden">
+    <div class="bg-white max-w-lg w-full mx-4 rounded-2xl shadow-xl border border-slate-200 overflow-hidden text-sm">
+      <div class="relative h-48 overflow-hidden" id="project-modal-image">
+        <!-- Image will be inserted here -->
+      </div>
+      <div class="p-5">
+        <div class="flex items-center justify-between mb-2">
+          <h3 id="project-modal-title" class="font-semibold text-slate-900 text-lg">Project</h3>
+          <button id="project-modal-close" class="text-slate-500 hover:text-slate-700">
+            <span class="sr-only">Close</span>
+            ✕
+          </button>
+        </div>
+        <p id="project-modal-body" class="text-slate-600 text-[13px] mb-3"></p>
+        <p class="text-[11px] text-slate-500">You can customise this description for each project with real data, impact
+          numbers, and stories from the ground.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (mobileBtn && mobileMenu) {
+      mobileBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    // Close mobile menu when clicking a link
+    document.querySelectorAll('#mobile-menu .nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Highlight active section in navbar
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function setActiveLink() {
+      let current = '';
+      const scrollY = window.pageYOffset;
+
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120; // offset for header
+        const sectionHeight = section.offsetHeight;
+        if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        const href = link.getAttribute('href');
+        if (href && href.startsWith('#')) {
+          const id = href.substring(1);
+          if (id === current) {
+            link.classList.add('text-emerald-600');
+          } else {
+            link.classList.remove('text-emerald-600');
+          }
+        }
+      });
+    }
+    window.addEventListener('scroll', setActiveLink);
+    window.addEventListener('load', setActiveLink);
+
+    // Fade-in sections on scroll
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // Contact form handling (demo only)
+    const contactForm = document.getElementById('contact-form');
+    const contactSuccess = document.getElementById('contact-success');
+
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        contactSuccess.classList.remove('hidden');
+        contactForm.reset();
+      });
+    }
+
+    // Project modal logic
+    const projectButtons = document.querySelectorAll('.project-more');
+    const projectModal = document.getElementById('project-modal');
+    const projectModalTitle = document.getElementById('project-modal-title');
+    const projectModalBody = document.getElementById('project-modal-body');
+    const projectModalImage = document.getElementById('project-modal-image');
+    const projectModalClose = document.getElementById('project-modal-close');
+
+    const projectDescriptions = {
+      'Community Learning Centres': 'Our community learning centres provide academic support, mentoring, and safe spaces for children and adolescents. We work closely with schools and families to prevent dropouts and encourage higher education.',
+      'Skill Development Workshops': 'Through our skill development programmes, we equip youth and women with practical skills such as tailoring, computer literacy, communication, and entrepreneurship, improving their employability and income.',
+      'Health & Awareness Camps': 'We organise periodic health camps in collaboration with medical professionals, focusing on preventive care, nutrition, menstrual health, and mental wellbeing for entire communities.'
+    };
+
+    // Project images (you can replace these placeholder URLs with real image URLs)
+    const projectImages = {
+      'Community Learning Centres': 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&h=400&fit=crop',
+      'Skill Development Workshops': 'https://images.unsplash.com/photo-1491975474562-1f4e30bc9468?w=800&h=400&fit=crop',
+      'Health & Awareness Camps': 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&h=400&fit=crop'
+    };
+
+    projectButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const projectName = btn.getAttribute('data-project');
+        projectModalTitle.textContent = projectName;
+        projectModalBody.textContent = projectDescriptions[projectName] || '';
+        
+        // Set the image
+        const imageUrl = projectImages[projectName];
+        if (imageUrl) {
+          projectModalImage.innerHTML = `<img src="${imageUrl}" alt="${projectName}" class="w-full h-full object-cover" />`;
+        } else {
+          projectModalImage.innerHTML = '<div class="w-full h-full bg-gradient-to-br from-emerald-300 to-sky-500"></div>';
+        }
+        
+        projectModal.classList.remove('hidden');
+      });
+    });
+
+    if (projectModalClose) {
+      projectModalClose.addEventListener('click', () => {
+        projectModal.classList.add('hidden');
+      });
+    }
+
+    projectModal.addEventListener('click', (e) => {
+      if (e.target === projectModal) {
+        projectModal.classList.add('hidden');
+      }
+    });
+  </script>
+</body>
+
+</html>
